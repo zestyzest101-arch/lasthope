@@ -1,0 +1,37 @@
+LIFELINK — GITHUB UPLOAD INSTRUCTIONS
+
+This archive is already arranged for a Streamlit app whose main file is app.py
+at the ROOT of the GitHub repository.
+
+EXPECTED REPOSITORY STRUCTURE
+app.py
+requirements.txt
+README.md
+.gitignore
+.streamlit/
+    config.toml
+database/
+    __init__.py
+    db.py
+services/
+    __init__.py
+    ai.py
+    i18n.py
+tests/
+    __init__.py
+    test_ai.py
+
+IMPORTANT
+1. Extract this ZIP on your computer first. Do NOT upload the ZIP file itself.
+2. Upload the CONTENTS of the extracted folder to the ROOT of the GitHub repo.
+3. Keep the database and services folders exactly as shown. Do not create
+   database/database or services/services.
+4. The Streamlit app entry point must be app.py (repository root).
+5. Do not upload lifelink.db. The app creates its own local SQLite database.
+6. Do not delete unrelated files or existing user data unless you have a backup.
+7. In Streamlit Community Cloud, set Main file path to: app.py
+8. Keep any API token in Streamlit Secrets; never put it in a Python file or GitHub.
+
+If the repository already contains old duplicate folders, remove only the
+incorrect duplicate copies after backing up anything important. Then upload
+the matching files and folders from this archive.
